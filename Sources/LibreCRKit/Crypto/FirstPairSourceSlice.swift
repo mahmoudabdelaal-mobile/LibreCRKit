@@ -3134,12 +3134,12 @@ public enum FirstPairSourceSlice {
             var bd0State = initBD0
 
             for shift in [24, 16, 8, 0] {
-                let cf0Source = [UInt8](repeating: 0, count: 3)
+                let cf0Source: [UInt8] = [UInt8](repeating: 0, count: 3)
                     + [0x05]
                     + Array(cf0State[0..<8])
                     + Array(cf0State[8..<12])
                     + Array(cf0State[12..<14])
-                let bd0Source = [UInt8](repeating: 0, count: 3)
+                let bd0Source: [UInt8] = [UInt8](repeating: 0, count: 3)
                     + [0x03]
                     + Array(bd0State[0..<8])
                     + Array(bd0State[8..<12])
